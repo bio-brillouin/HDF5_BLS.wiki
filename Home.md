@@ -16,7 +16,7 @@ The HDF5_BLS library can be installed using the following command:
 pip install HDF5_BLS
 ```
 
-## Usage
+## Quick start guide
 
 To use the HDF5_BLS library, you need to import it in your Python script:
 
